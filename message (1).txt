@@ -1,0 +1,1440 @@
+
+local genv = getgenv()
+local fenv = getfenv()
+local _5 = loadstring(game:HttpGet("https://sirius.menu/rayfield"))()
+local _call7 = _5:CreateWindow({
+    LoadingTitle = "AKATSUKI HUB",
+    KeySettings = {
+        Subtitle = "Link In Discord Server",
+        Title = "\xF0\x9F\x94\xAB TB3 | Key",
+        Key = {
+            [1] = "https://pastebin.com/raw/ZnQZnuuz",
+        },
+        GrabKeyFromSite = true,
+        SaveKey = false,
+        FileName = "TB3Key",
+        Note = "Join Server From Main Tab",
+    },
+    KeySystem = false,
+    DisableBuildWarnings = false,
+    Discord = {
+        Enabled = true,
+        RememberJoins = true,
+        Invite = "Xf2YjBxQ",
+    },
+    ConfigurationSaving = {
+        Enabled = false,
+        FileName = "AKATSUKI Hub",
+    },
+    DisableRayfieldPrompts = false,
+    Name = "\xF0\x9F\x94\xAB TB3 | Script \xF0\x9F\x93\x83 | \xF0\x9F\x92\x8E PAYED PREMIUM \xF0\x9F\x92\xB0",
+    ToggleUIKeybind = "K",
+    Theme = "Default",
+    LoadingSubtitle = "BY DEMONIC",
+    Icon = 0,
+    ShowText = "Rayfield",
+})
+genv.MainWindow = _call7
+local _call9 = game:GetService("UserInputService")
+fenv.uis = _call9
+local _call11 = game:GetService("TweenService")
+fenv.TweenService = _call11
+local _call14 = game.CoreGui:FindFirstChild("CustomScreenGui")
+fenv.existingGui = _call14
+_call14:Destroy()
+local _call18 = Instance.new("ScreenGui")
+fenv.ScreenGui = _call18
+_call18.Name = "CustomScreenGui"
+local _call20 = Instance.new("Frame")
+fenv.Frame = _call20
+local _call22 = Instance.new("TextButton")
+fenv.TextButton = _call22
+_call18.Parent = game.CoreGui
+_call18.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+_call20.Parent = _call18
+_call20.BackgroundColor3 = Color3.fromRGB(20, 20, 20)
+_call20.BorderColor3 = Color3.fromRGB(0, 0, 0)
+_call20.BorderSizePixel = 0
+_call20.Position = UDim2.new(1, - 120, 0, 30)
+_call20.Size = UDim2.new(0, 60, 0, 60)
+local _call35 = Instance.new("ImageLabel")
+_call35.Parent = _call20
+_call35.Size = UDim2.new(1, 0, 1, 0)
+_call35.Position = UDim2.new(0, 0, 0, 0)
+_call35.Image = "rbxassetid://120088356545075"
+_call22.Parent = _call35
+_call22.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+_call22.BackgroundTransparency = 1
+_call22.BorderColor3 = Color3.fromRGB(0, 0, 0)
+_call22.BorderSizePixel = 0
+_call22.Size = UDim2.new(1, 0, 1, 0)
+_call22.Font = Enum.Font.SourceSans
+_call22.Text = ""
+_call22.TextColor3 = Color3.fromRGB(255, 255, 255)
+_call22.TextSize = 27
+fenv.createTextShadow = function(_50, _50_2, _50_3, _50_4, _50_5)
+    fenv.shadowOffset = 2
+    local _call52 = Instance.new("TextLabel", _call20)
+    fenv.shadowLabel = _call52
+    _call52.Size = _50.Size
+    _call52.Position = (_50.Position + UDim2.new(0, 2, 0, 2))
+    _call52.Text = _50.Text
+    _call52.TextScaled = _50.TextScaled
+    _call52.Font = _50.Font
+    _call52.BackgroundTransparency = 1
+    _call52.TextSize = _50.TextSize
+    _call52.TextTransparency = 0.5
+end
+fenv.shadowOffset = 2
+local _call63 = Instance.new("TextLabel", _call20)
+fenv.shadowLabel = _call63
+_call63.Size = _call22.Size
+_call63.Position = (_call22.Position + UDim2.new(0, 2, 0, 2))
+_call63.Text = _call22.Text
+_call63.TextScaled = _call22.TextScaled
+_call63.Font = _call22.Font
+_call63.BackgroundTransparency = 1
+_call63.TextSize = _call22.TextSize
+_call63.TextTransparency = 0.5
+local _call74 = Instance.new("UIStroke", _call20)
+fenv.glowStroke = _call74
+_call74.Thickness = 3
+_call74.Transparency = 0.8
+_call74.Color = Color3.fromRGB(230, 0, 0)
+local _call78 = Instance.new("UIGradient", _call74)
+fenv.gradient = _call78
+local _call88 = ColorSequence.new({
+    [1] = ColorSequenceKeypoint.new(0, Color3.fromRGB(230, 0, 0)),
+    [2] = ColorSequenceKeypoint.new(1, Color3.fromRGB(71, 71, 71)),
+})
+_call78.Color = _call88
+_call78.Rotation = 45
+local _call94 = TweenInfo.new(1, Enum.EasingStyle.Sine, Enum.EasingDirection.InOut)
+fenv.tweenInfo = _call94
+local _call98 = _call11:Create(_call20, _call94, {
+    Position = UDim2.new(0.5, 0, 0.3, 0),
+})
+fenv.tweenShowFrame = _call98
+fenv.createGlowEffect = function(_99, _99_2, _99_3, _99_4, _99_5)
+    local _call105 = TweenInfo.new(1, Enum.EasingStyle.Sine, Enum.EasingDirection.InOut, - 1, true)
+    fenv.glowTweenInfo = _call105
+    local _call107 = _call11:Create(_99, _call105, {
+        Thickness = 5,
+        Transparency = 0.1,
+    })
+    fenv.tween = _call107
+    _call107:Play()
+end
+local _call115 = TweenInfo.new(1, Enum.EasingStyle.Sine, Enum.EasingDirection.InOut, - 1, true)
+fenv.glowTweenInfo = _call115
+local _call117 = _call11:Create(_call74, _call115, {
+    Thickness = 5,
+    Transparency = 0.1,
+})
+fenv.tween = _call117
+_call117:Play()
+_call22.MouseButton1Click:Connect(function(_123, _123_2, _123_3, _123_4)
+    _5:IsVisible()
+    _5:SetVisibility(false)
+end)
+fenv.makeDraggable = function(_128, _128_2, _128_3, _128_4, _128_5, _128_6)
+    fenv.dragging = nil
+    fenv.dragStart = nil
+    fenv.startPos = nil
+    fenv.lastInputChangedConnection = nil
+    fenv.beginDrag = function(_129, _129_2, _129_3, _129_4, _129_5)
+        local _ = _129.UserInputType == Enum.UserInputType.MouseButton1
+        local _ = _129.UserInputType == Enum.UserInputType.Touch
+    end
+    fenv.endDrag = function(_138, _138_2, _138_3, _138_4)
+        local _ = _138.UserInputType == Enum.UserInputType.MouseButton1
+        local _ = _138.UserInputType == Enum.UserInputType.Touch
+    end
+    _128.InputBegan:Connect(function(_150, _150_2, _150_3, _150_4, _150_5)
+        local _ = _150.UserInputType == Enum.UserInputType.MouseButton1
+        local _ = _150.UserInputType == Enum.UserInputType.Touch
+    end)
+    _128.InputEnded:Connect(function(_162, _162_2, _162_3, _162_4)
+        local _ = _162.UserInputType == Enum.UserInputType.MouseButton1
+        local _ = _162.UserInputType == Enum.UserInputType.Touch
+    end)
+    for _173, _173_2 in ipairs(_128:GetDescendants()) do
+        _173_2:IsA("GuiObject")
+        _173_2.InputBegan:Connect(function(_179, _179_2, _179_3, _179_4, _179_5)
+            local _ = _179.UserInputType == Enum.UserInputType.MouseButton1
+            local _ = _179.UserInputType == Enum.UserInputType.Touch
+        end)
+        _173_2.InputEnded:Connect(function(_191, _191_2, _191_3, _191_4)
+            local _ = _191.UserInputType == Enum.UserInputType.MouseButton1
+            local _ = _191.UserInputType == Enum.UserInputType.Touch
+        end)
+    end
+    _call9.InputEnded:Connect(function(_203, _203_2, _203_3, _203_4)
+        local _ = fenv.dragging
+    end)
+end
+fenv.dragging = nil
+fenv.dragStart = nil
+fenv.startPos = nil
+fenv.lastInputChangedConnection = nil
+fenv.beginDrag = function(_205, _205_2, _205_3, _205_4, _205_5)
+    local _ = _205.UserInputType == Enum.UserInputType.MouseButton1
+    local _ = _205.UserInputType == Enum.UserInputType.Touch
+end
+fenv.endDrag = function(_214, _214_2, _214_3, _214_4)
+    local _ = _214.UserInputType == Enum.UserInputType.MouseButton1
+    local _ = _214.UserInputType == Enum.UserInputType.Touch
+end
+_call20.InputBegan:Connect(function(_226, _226_2, _226_3, _226_4, _226_5)
+    local _ = _226.UserInputType == Enum.UserInputType.MouseButton1
+    local _ = _226.UserInputType == Enum.UserInputType.Touch
+end)
+_call20.InputEnded:Connect(function(_238, _238_2, _238_3, _238_4)
+    local _ = _238.UserInputType == Enum.UserInputType.MouseButton1
+    local _ = _238.UserInputType == Enum.UserInputType.Touch
+end)
+for _249, _249_2 in ipairs(_call20:GetDescendants()) do
+    _249_2:IsA("GuiObject")
+    _249_2.InputBegan:Connect(function(_255, _255_2, _255_3, _255_4, _255_5)
+        local _ = _255.UserInputType == Enum.UserInputType.MouseButton1
+        local _ = _255.UserInputType == Enum.UserInputType.Touch
+    end)
+    _249_2.InputEnded:Connect(function(_267, _267_2, _267_3, _267_4)
+        local _ = _267.UserInputType == Enum.UserInputType.MouseButton1
+        local _ = _267.UserInputType == Enum.UserInputType.Touch
+    end)
+end
+_call9.InputEnded:Connect(function(_279, _279_2, _279_3, _279_4)
+
+end)
+local _call281 = _call7:CreateTab("\xF0\x9F\x8F\xA0 Home")
+_call281:CreateSection("Welcome!")
+_call281:CreateParagraph({
+    Title = "Welcome!",
+    Content = "Thank you for using Mugi's Hub",
+})
+_call281:CreateSection("User Information")
+local _LocalPlayer289 = game.Players.LocalPlayer
+_call281:CreateLabel("Player: " .. _LocalPlayer289.Name)
+_call281:CreateLabel("User Id: " .. _LocalPlayer289.UserId)
+_call281:CreateSection("Game and Executor")
+_call281:CreateLabel("Game: " .. game:GetService("MarketplaceService"):GetProductInfo(game.PlaceId).Name)
+local _309, _309_2 = identifyexecutor()
+_call281:CreateLabel("Executor: " .. _309)
+_call281:CreateSection("Hardware")
+local _ = fenv.syn
+local _316, _316_2 = identifyexecutor()
+_316:lower():find("scriptware")
+_call281:CreateLabel("HWID: ScriptWare HWID is not publicly accessible")
+_call281:CreateSection("Date + Time")
+_call281:CreateLabel("Date: 2025-12-24")
+_call281:CreateLabel("Time: 15:54:56")
+_call281:CreateSection("Credits")
+_call281:CreateButton({
+    Name = "Join Discord!",
+    Callback = function(_333, _333_2, _333_3, _333_4)
+        setclipboard("https://discord.gg/Xf2YjBxQ")
+        print("Copied to clipboard!")
+        _5:Notify({
+            Image = "clipboard",
+            Duration = 8.5,
+            Title = "Link Copied!",
+            Content = "The Discord link has been copied to your clipboard.",
+        })
+    end,
+})
+_call281:CreateLabel("Credits: Mugi | 1tz.mugi")
+local _call341 = _call7:CreateTab("\xF0\x9F\x93\x9F Main")
+_call341:CreateSection("Money Vulnerability")
+_call341:CreateParagraph({
+    Title = "Infinite Money Guide",
+    Content = "Buy Ice Fruitz Ingredients Button below, use the 'Teleport' menu to tp to the 'cookpot', and wait for them to be done then fill pitchers cup. Enable 'Instant Interact' DONT HOLD OUT CUP just press 'Infinite Money' and you now have 990k dirty money. Enjoy!",
+})
+local _call347 = game:GetService("Workspace")
+_call341:CreateToggle({
+    CurrentValue = false,
+    Callback = function(_352, _352_2, _352_3, _352_4, _352_5)
+        for _355, _355_2 in pairs(_call347:GetDescendants()) do
+            _355_2:IsA("ProximityPrompt")
+            _355_2.HoldDuration = 0
+        end
+        game:GetService("ProximityPromptService").PromptButtonHoldBegan:Connect(function(_361, _361_2, _361_3)
+            _361.HoldDuration = 0
+        end)
+    end,
+    Name = "Instant Interact",
+    Flag = "InstantInteractToggle",
+})
+local _LocalPlayer363 = game.Players.LocalPlayer
+_LocalPlayer363:WaitForChild("PlayerGui")
+fenv.createBlackout = function(_366, _366_2, _366_3)
+
+end
+fenv.destroyBlackout = function(_367)
+
+end
+fenv.teleport = function(_368, _368_2, _368_3, _368_4, _368_5)
+    for _375, _375_2 in pairs(workspace["1# Map"].RandomStuff:GetDescendants()) do
+        _375_2:IsA("Seat")
+        local _ = (_375_2.Position - Vector3.new(- 1487.5783691406, 251.75901794434, - 408.81008911133)).Magnitude
+        error("line 1: attempt to compare table < number")
+    end
+end
+fenv.checkSell = function(_381, _381_2, _381_3, _381_4)
+    _LocalPlayer363:WaitForChild("Backpack"):FindFirstChild("Ice-Fruit Cupz")
+    return true
+end
+_call341:CreateButton({
+    Name = "Dupe Money / Infinite Money",
+    Callback = function(_388)
+        local _Character389 = _LocalPlayer363.Character
+        _LocalPlayer363:WaitForChild("Backpack"):FindFirstChild("Ice-Fruit Cupz")
+        local _ = _Character389:FindFirstChild("HumanoidRootPart").CFrame
+        local _call398 = workspace:FindFirstChild("IceFruit Sell")
+        _call398:FindFirstChild("ProximityPrompt")
+        local _Humanoid402 = _LocalPlayer363.Character.Humanoid
+        _Humanoid402:EquipTool(_LocalPlayer363.Backpack:FindFirstChild("Ice-Fruit Cupz"))
+        local _ = _call398.Position.X
+        local _ = _call398.Position.Y
+        local _ = _call398.Position.Z
+        for _420, _420_2 in pairs(workspace["1# Map"].RandomStuff:GetDescendants()) do
+            _420_2:IsA("Seat")
+            local _ = (_420_2.Position - Vector3.new(- 1487.5783691406, 251.75901794434, - 408.81008911133)).Magnitude
+            error("line 1: attempt to compare table < number")
+        end
+    end,
+})
+local _gameReplicatedStorage426 = game.ReplicatedStorage
+_call341:CreateButton({
+    Name = "Buy Ice Fruitz Items",
+    Callback = function(_429, _429_2, _429_3)
+        local _ = _gameReplicatedStorage426.ExoticStock:FindFirstChild("Ice-Fruit Bag").Value
+        local _ = _gameReplicatedStorage426.ExoticStock:FindFirstChild("Ice-Fruit Cupz").Value
+        local _ = _gameReplicatedStorage426.ExoticStock:FindFirstChild("FijiWater").Value
+        local _ = _gameReplicatedStorage426.ExoticStock:FindFirstChild("FreshWater").Value
+        _gameReplicatedStorage426.ExoticShopRemote:InvokeServer("Ice-Fruit Bag")
+        task.wait(1.25)
+        _gameReplicatedStorage426.ExoticShopRemote:InvokeServer("Ice-Fruit Cupz")
+        task.wait(1.25)
+        _gameReplicatedStorage426.ExoticShopRemote:InvokeServer("FijiWater")
+        task.wait(1.25)
+        _gameReplicatedStorage426.ExoticShopRemote:InvokeServer("FreshWater")
+        task.wait(1.25)
+        game.Players.LocalPlayer.Backpack:FindFirstChild("Ice-Fruit Bag")
+        game.Players.LocalPlayer.Backpack:FindFirstChild("Ice-Fruit Cupz")
+        game.Players.LocalPlayer.Backpack:FindFirstChild("FijiWater")
+        game.Players.LocalPlayer.Backpack:FindFirstChild("FreshWater")
+        _5:Notify({
+            Image = 4483362458,
+            Duration = 5,
+            Title = "AutoBuy",
+            Content = "Items purchased successfully!",
+        })
+    end,
+})
+_call341:CreateSection("Teleport Dropdown")
+_call341:CreateParagraph({
+    Title = "Teleport",
+    Content = "Click the drag down menu and tap a hotspot you want to go, then press 'teleport to' to teleport there. Enjoy!",
+})
+local _call485 = Vector3.new(- 202.7586, 283.6267, - 1222.1841)
+Vector3.new(- 987.11, 253.72, - 685.13)
+Vector3.new(- 785.22, 273.84, 1415.04)
+Vector3.new(- 163, 397, - 594)
+Vector3.new(- 614, 356, - 683)
+Vector3.new(- 613.78, 356.49, - 689.02)
+Vector3.new(92967.35, 122098.5, 17233.48)
+Vector3.new(66192.45, 123615.71, 5744.73)
+Vector3.new(72426.18, 128855.64, - 1081.06)
+Vector3.new(- 385.97, 253.41, - 1236.36)
+Vector3.new(- 393.72, 253.82, - 1108.29)
+Vector3.new(- 694.26, 253.78, - 681.81)
+Vector3.new(- 388.34, 340.34, - 562.64)
+Vector3.new(- 733.03, 286.94, - 779.16)
+Vector3.new(93428.23, 14484.71, 561.8)
+Vector3.new(- 450.37, 288.34, - 1044.73)
+Vector3.new(- 1565.95, 256.58, 2402.49)
+Vector3.new(- 1590.83, 254.27, 18.92)
+Vector3.new(- 367.6, 254.45, - 383.44)
+Vector3.new(- 1524.53, 274.16, - 982.53)
+local _LocalPlayer525 = game.Players.LocalPlayer
+_call341:CreateDropdown({
+    Name = "Select Location",
+    CurrentOption = {
+        [1] = "Bank\xF0\x9F\x8F\xA6",
+    },
+    Flag = "TeleportDropdown",
+    MultipleOptions = false,
+    Callback = function(_528, _528_2, _528_3, _528_4)
+        local _ = _528[1]
+        local _ = _528[1]
+        local _ = _528[1]
+        local _ = _528[1]
+        local _ = _528[1]
+        local _ = _528[1]
+        local _ = _528[1]
+        local _ = _528[1]
+        local _ = _528[1]
+        local _ = _528[1]
+        local _ = _528[1]
+        local _ = _528[1]
+        local _ = _528[1]
+        local _ = _528[1]
+        local _ = _528[1]
+        local _ = _528[1]
+        local _ = _528[1]
+        local _ = _528[1]
+        local _ = _528[1]
+        local _ = _528[1]
+    end,
+    Options = {
+        [1] = "Bank\xF0\x9F\x8F\xA6",
+        [2] = "Cash Wash\xF0\x9F\xA7\xBA",
+        [3] = "Safe\xF0\x9F\x94\x90",
+        [4] = "Penthouse\xF0\x9F\x8F\xA1",
+        [5] = "Penthouse Cook Pot\xF0\x9F\x8F\xA0",
+        [6] = "Old Penthouse\xF0\x9F\x8F\xA0",
+        [7] = "Gunshop 1\xF0\x9F\x94\xAB",
+        [8] = "Gunshop 2\xF0\x9F\x94\xAB",
+        [9] = "Gunshop 3\xF0\x9F\x94\xAB",
+        [10] = "Dealership\xF0\x9F\x9A\x97",
+        [11] = "Dealership Lot\xF0\x9F\x9A\x97",
+        [12] = "Backpack\xF0\x9F\x8E\x92",
+        [13] = "Market\xF0\x9F\x9B\x92",
+        [14] = "Abandoned($$$)\xF0\x9F\x8F\x9A\xEF\xB8\x8F",
+        [15] = "Studio($$$)\xF0\x9F\x8E\xAC",
+        [16] = "House 1\xF0\x9F\x8F\xA0",
+        [17] = "House 2\xF0\x9F\x8F\xA0",
+        [18] = "Hospital\xF0\x9F\x8F\xA5",
+        [19] = "MarGreens\xF0\x9F\xA5\x97",
+        [20] = "Lemonade\xF0\x9F\x8D\x8B",
+    },
+})
+_call341:CreateButton({
+    Name = "Teleport To",
+    Callback = function()
+        local _ = _call485.X
+        local _ = _call485.Y
+        local _ = _call485.Z
+        local _Character555 = _LocalPlayer525.Character
+        local _call557 = _Character555:WaitForChild("Humanoid")
+        _Character555:WaitForChild("HumanoidRootPart")
+        _call557:ChangeState(0)
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        _LocalPlayer525:GetAttribute("LastACPos")
+        task.wait()
+        local _ = _LocalPlayer525.GetAttribute
+        error("internal 546: <25ms: infinitelooperror>")
+    end,
+})
+_call341:CreateSection("GUI's")
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui")
+_call341:CreateDropdown({
+    Name = "Select GUIs",
+    CurrentOption = {},
+    Flag = "GuiSelectorDropdown",
+    Options = {
+        [1] = "Bronx Clothing",
+        [2] = "Crafting",
+        [3] = "Animations",
+        [4] = "Bronx Market",
+        [5] = "Bronx Tattoos",
+        [6] = "Megaphone List",
+    },
+    Callback = function(_769)
+    end,
+    MultipleOptions = true,
+})
+_call341:CreateToggle({
+    CurrentValue = false,
+    Callback = function(_772, _772_2, _772_3, _772_4, _772_5)
+        for _773, _773_2 in ipairs(_769) do
+            error("line 1: attempt to index nil with number")
+        end
+    end,
+    Name = "Open Selected GUIs",
+    Flag = "GuiOpenToggle",
+})
+_call341:CreateSection("Gun Dupe")
+local _LocalPlayer782 = cloneref(game:GetService("Players")).LocalPlayer
+local _ = _LocalPlayer782.Character
+_LocalPlayer782:WaitForChild("Backpack")
+_LocalPlayer782.CharacterAdded:Connect(function(_789)
+    local _ = _LocalPlayer782.Character
+end)
+task.spawn(function(_795, _795_2, _795_3, _795_4)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    task.wait(0.1)
+    error("internal 546: <25ms: infinitelooperror>")
+end)
+_call341:CreateButton({
+    Name = "Dupe Tools",
+    Callback = function(_798, _798_2, _798_3, _798_4, _798_5)
+        local _call800 = _Character790:FindFirstChildOfClass("Tool")
+        _call800.Parent = _LocalPlayer782:WaitForChild("Backpack")
+        task.wait(0.5)
+        local _ = _call800.Name
+        type(_LocalPlayer782.GetNetworkPing)
+        tick()
+        local _call805 = Instance.new("BoolValue")
+        _call805.Parent = cloneref(game:GetService("ReplicatedStorage"))
+        _call805.Name = "PingTest_46238"
+        error("internal 546: <25ms: infinitelooperror>")
+    end,
+})
+_call341:CreateParagraph({
+    Title = "Duping",
+    Content = "To dupe your gun, Hold a gun in your hand, press 'Dupe Tool' and itll dupe it. I wouldnt recommend using auto dupe as it can be very buggy, when duping make sure not to have more than 2-3 guns at a time, other than that, Enjoy!",
+})
+_call341:CreateSection("Auto dupe item")
+_call341:CreateToggle({
+    CurrentValue = false,
+    Callback = function(_812, _812_2)
+    end,
+    Name = "Auto Dupe Tools",
+    Flag = "AutoDupeGun",
+})
+local _ = game.Players.LocalPlayer.Character
+local _call817 = _call7:CreateTab("\xF0\x9F\x94\xAB Combat")
+_call817:CreateSection("Weapon Modifications")
+_call817:CreateParagraph({
+    Title = "Gun Modifications",
+    Content = "If Gun modifications dont work it means your exectuor dont support it!",
+})
+_call817:CreateToggle({
+    CurrentValue = false,
+    Name = "Instant Equip",
+    Callback = function(_824, _824_2, _824_3, _824_4)
+    end,
+})
+_call817:CreateToggle({
+    CurrentValue = false,
+    Name = "Instant Reload",
+    Callback = function(_827, _827_2)
+    end,
+})
+_call817:CreateToggle({
+    CurrentValue = false,
+    Name = "No Jam",
+    Callback = function(_830)
+    end,
+})
+_call817:CreateToggle({
+    CurrentValue = false,
+    Name = "No Recoil",
+    Callback = function(_833, _833_2, _833_3, _833_4)
+    end,
+})
+_call817:CreateToggle({
+    CurrentValue = false,
+    Name = "No Spread",
+    Callback = function(_836, _836_2, _836_3, _836_4, _836_5)
+    end,
+})
+_call817:CreateToggle({
+    CurrentValue = false,
+    Name = "Full Auto",
+    Callback = function(_839)
+    end,
+})
+_call817:CreateToggle({
+    CurrentValue = false,
+    Name = "Infinite Ammo",
+    Callback = function(_842, _842_2, _842_3, _842_4, _842_5)
+    end,
+})
+_call817:CreateToggle({
+    CurrentValue = false,
+    Name = "LifeSteal",
+    Callback = function(_845, _845_2, _845_3)
+    end,
+})
+_call817:CreateToggle({
+    CurrentValue = false,
+    Name = "1 Tap",
+    Callback = function(_848, _848_2, _848_3, _848_4)
+    end,
+})
+local _call850 = _call7:CreateTab("\xF0\x9F\xA7\x91\xE2\x80\x8D\xF0\x9F\x8C\xBE Auto Farms")
+_call850:CreateSection("Enabled")
+local _ = workspace.CurrentCamera
+fenv.stuidoprompt = function(_854, _854_2, _854_3, _854_4, _854_5)
+
+end
+_call850:CreateParagraph({
+    Title = "Auto Farms",
+    Content = "When using Construction Farm, make sure you press 'Q' to auto lock your camera, also if certain buttons don't work then that job is on cool down, Enjoy",
+})
+_call850:CreateToggle({
+    CurrentValue = false,
+    Callback = function(_859)
+    end,
+    Name = "Enable Rob Studio",
+    Flag = "RobStudioToggle",
+})
+local _ = game.Players.LocalPlayer
+_call850:CreateToggle({
+    CurrentValue = false,
+    Callback = function(_864)
+    end,
+    Name = "Enable Dumpster",
+    Flag = "LootTrashToggle",
+})
+local _ = game:GetService("Players").LocalPlayer
+_call850:CreateToggle({
+    CurrentValue = false,
+    Callback = function(_870, _870_2, _870_3)
+    end,
+    Name = "Enable Construction",
+    Flag = "ConstructionFarmFlag",
+})
+local _ = game:GetService("Players").LocalPlayer
+local _ = workspace.CurrentCamera
+fenv.BypassTp = function(_875, _875_2, _875_3)
+
+end
+Vector3.new(- 615, 254, - 695)
+fenv.updateDoors = function()
+
+end
+fenv.HouseRobPrompts = function(_879, _879_2, _879_3)
+
+end
+_call850:CreateToggle({
+    CurrentValue = false,
+    Callback = function(_882, _882_2, _882_3)
+    end,
+    Name = "Enable Rob House",
+    Flag = "RobHouseToggle",
+})
+local _ = game.Players.LocalPlayer
+workspace:FindFirstChild("CAR ROBBERY")
+_call850:CreateToggle({
+    CurrentValue = false,
+    Callback = function(_889, _889_2)
+    end,
+    Name = "Enable Rob Cars",
+    Flag = "AutoRobToggle",
+})
+local _call893 = game:GetService("RunService")
+game:GetService("ReplicatedStorage")
+game:GetService("UserInputService")
+local _ = workspace.CurrentCamera
+game:GetService("Players").LocalPlayer:GetMouse()
+local _call903 = _call7:CreateTab("\xF0\x9F\xA4\x96 Aimbot")
+_call903:CreateSection("Enable Wallbang")
+genv.wallbang = false
+_call903:CreateToggle({
+    CurrentValue = false,
+    Callback = function(_908)
+    end,
+    Name = "Enable Wallbang",
+    Flag = "WallbangToggle",
+})
+fenv.RootPart = function(_909)
+
+end
+fenv.CanWallbang = function(_910, _910_2, _910_3, _910_4, _910_5, _910_6)
+
+end
+fenv.AttemptSilentShot = function(_911)
+
+end
+_call903:CreateSection("Enable Aimbot")
+_call903:CreateToggle({
+    CurrentValue = false,
+    Name = "Enable Aimbot",
+    Callback = function(_916, _916_2, _916_3, _916_4)
+    end,
+})
+_call903:CreateSlider({
+    Name = "Aimbot Distance",
+    Suffix = "studs",
+    CurrentValue = 100,
+    Increment = 5,
+    Range = {
+        [1] = 10,
+        [2] = 500,
+    },
+    Callback = function(_919)
+    end,
+})
+_call893.RenderStepped:Connect(function(_923, _923_2, _923_3, _923_4)
+
+end)
+_call903:CreateSection("Enable Hitbox")
+_call903:CreateToggle({
+    CurrentValue = false,
+    Callback = function(_928, _928_2, _928_3, _928_4, _928_5)
+    end,
+    Name = "Enable Hitbox Expander",
+    Flag = "ToggleGiant",
+})
+_call903:CreateSlider({
+    Callback = function(_931)
+    end,
+    Name = "Hitbox Multiplier",
+    Suffix = "px",
+    CurrentValue = 25,
+    Increment = 1,
+    Range = {
+        [1] = 5,
+        [2] = 100,
+    },
+    Flag = "HitboxSize",
+})
+_call903:CreateSection("FOV Circle")
+_call903:CreateColorPicker({
+    Color = Color3.fromRGB(128, 0, 128),
+    Name = "FOV Color",
+    Callback = function(_938, _938_2, _938_3, _938_4)
+    end,
+})
+_call893.RenderStepped:Connect(function()
+
+end)
+_call903:CreateToggle({
+    CurrentValue = false,
+    Name = "Enable FOV Circle",
+    Callback = function(_945)
+    end,
+})
+_call903:CreateSlider({
+    Name = "Radius",
+    Suffix = "px",
+    CurrentValue = 100,
+    Increment = 10,
+    Range = {
+        [1] = 50,
+        [2] = 500,
+    },
+    Callback = function(_948, _948_2, _948_3, _948_4, _948_5)
+    end,
+})
+_call903:CreateSection("Enable Snaplines")
+local _call952 = Drawing.new("Line")
+_call952.Color = Color3.new(1, 1, 1)
+_call952.Thickness = 2
+_call952.Transparency = 1
+_call952.Visible = false
+Color3.new(1, 1, 1)
+_call893.RenderStepped:Connect(function(_960)
+
+end)
+_call903:CreateToggle({
+    CurrentValue = false,
+    Callback = function(_963, _963_2, _963_3, _963_4, _963_5, _963_6)
+    end,
+    Name = "Enable Snaplines",
+    Flag = "AimSnaplineToggle",
+})
+_call903:CreateColorPicker({
+    Color = Color3.new(1, 1, 1),
+    Callback = function(_968)
+    end,
+    Name = "Line Color",
+    Flag = "SnaplineColorPicker",
+})
+_call903:CreateSection("Trigger Bot")
+_call903:CreateToggle({
+    CurrentValue = false,
+    Callback = function(_973, _973_2)
+    end,
+    Name = "Enable Trigger Bot",
+    Flag = "AutoClickToggle",
+})
+_call903:CreateSlider({
+    Callback = function(_976, _976_2, _976_3, _976_4, _976_5)
+    end,
+    Name = "Trigger Delay",
+    Suffix = "%",
+    CurrentValue = 0.1,
+    Increment = 0.01,
+    Range = {
+        [1] = 0.01,
+        [2] = 1,
+    },
+    Flag = "ClickDelaySlider",
+})
+spawn(function(_978)
+
+end)
+_call903:CreateSection("ESP")
+local _call982 = game:GetService("RunService")
+local _call984 = game:GetService("Players")
+local _LocalPlayer985 = _call984.LocalPlayer
+local _ = workspace.CurrentCamera
+Color3.new(1, 1, 1)
+local _ = Vector2.new
+local _ = Color3.new
+local _Drawingnew991 = Drawing.new
+local _call993 = Color3.fromRGB(255, 255, 255)
+for _996, _996_2 in pairs(_call984:GetPlayers()) do
+    local _ = _996_2 == _LocalPlayer985
+    local _call998 = _Drawingnew991("Line")
+    _call998.Thickness = 1
+    _call998.Color = _call993
+    _call998.Transparency = 1
+    _call998.Visible = false
+    local _call999 = _Drawingnew991("Line")
+    _call999.Thickness = 1
+    _call999.Color = _call993
+    _call999.Transparency = 1
+    _call999.Visible = false
+    local _call1000 = _Drawingnew991("Line")
+    _call1000.Thickness = 1
+    _call1000.Color = _call993
+    _call1000.Transparency = 1
+    _call1000.Visible = false
+    local _call1001 = _Drawingnew991("Line")
+    _call1001.Thickness = 1
+    _call1001.Color = _call993
+    _call1001.Transparency = 1
+    _call1001.Visible = false
+    local _call1002 = _Drawingnew991("Line")
+    _call1002.Thickness = 1
+    _call1002.Color = _call993
+    _call1002.Transparency = 1
+    _call1002.Visible = false
+end
+_call984.PlayerAdded:Connect(function(_1006, _1006_2, _1006_3, _1006_4, _1006_5, _1006_6)
+
+end)
+_call984.PlayerRemoving:Connect(function(_1010, _1010_2, _1010_3, _1010_4)
+
+end)
+_call982.RenderStepped:Connect(function(_1014)
+
+end)
+_call903:CreateToggle({
+    CurrentValue = false,
+    Callback = function(_1017, _1017_2)
+    end,
+    Name = "Enable Skeleton",
+    Flag = "SkeletonESPEnabled",
+})
+for _1020, _1020_2 in pairs(_call984:GetPlayers()) do
+    local _ = _1020_2 == _LocalPlayer985
+    local _ = _1020_2.Character
+    _1020_2.Character.AncestryChanged:Connect(function(_1027, _1027_2, _1027_3, _1027_4, _1027_5, _1027_6)
+    end)
+    _1020_2.CharacterAdded:Connect(function(_1031, _1031_2)
+    end)
+end
+_call984.PlayerAdded:Connect(function(_1035)
+
+end)
+_call984.PlayerRemoving:Connect(function(_1039, _1039_2, _1039_3, _1039_4)
+
+end)
+_call903:CreateToggle({
+    CurrentValue = false,
+    Callback = function(_1042, _1042_2, _1042_3, _1042_4, _1042_5, _1042_6)
+    end,
+    Name = "Enable Chams",
+    Flag = "HighlightToggle",
+})
+for _1045, _1045_2 in pairs(_call984:GetPlayers()) do
+    local _ = _1045_2 == _LocalPlayer985
+    local _ = _1045_2.Character
+    _1045_2.Character.AncestryChanged:Connect(function(_1052, _1052_2, _1052_3)
+    end)
+    _1045_2.CharacterAdded:Connect(function(_1056, _1056_2, _1056_3, _1056_4, _1056_5)
+    end)
+end
+_call984.PlayerAdded:Connect(function(_1060, _1060_2)
+
+end)
+_call903:CreateToggle({
+    CurrentValue = false,
+    Callback = function(_1063, _1063_2, _1063_3, _1063_4, _1063_5, _1063_6)
+    end,
+    Name = "Enable Name",
+    Flag = "ESPToggle",
+})
+_call903:CreateToggle({
+    CurrentValue = false,
+    Name = "Enable Tracers",
+    Callback = function(_1066, _1066_2, _1066_3, _1066_4)
+    end,
+})
+_call982.RenderStepped:Connect(function(_1070, _1070_2, _1070_3)
+
+end)
+_call984.PlayerRemoving:Connect(function(_1074)
+
+end)
+_call903:CreateSection("NoClip")
+_call982.Stepped:Connect(function()
+
+end)
+_call903:CreateToggle({
+    CurrentValue = false,
+    Callback = function(_1083, _1083_2, _1083_3)
+    end,
+    Name = "Enable No-Clip",
+    Flag = "4",
+})
+local _call1085 = _call7:CreateTab("\xF0\x9F\xA7\xA9 Misc")
+_call1085:CreateSection("Other")
+local _ = workspace.CurrentCamera
+_call1085:CreateToggle({
+    CurrentValue = true,
+    Callback = function(_1091, _1091_2, _1091_3)
+    end,
+    Name = "Feild Of View",
+    Flag = "EnableFOVToggle",
+})
+_call1085:CreateSlider({
+    Callback = function(_1094, _1094_2)
+    end,
+    Name = "Value",
+    Suffix = "",
+    CurrentValue = 120,
+    Increment = 1,
+    Range = {
+        [1] = 70,
+        [2] = 120,
+    },
+    Flag = "FOVSlider",
+})
+_call1085:CreateSection("Ambient Enable")
+_call1085:CreateToggle({
+    CurrentValue = false,
+    Callback = function(_1101, _1101_2, _1101_3, _1101_4, _1101_5, _1101_6)
+    end,
+    Name = "Enable Ambient",
+    Flag = "EnableAmbientToggle",
+})
+_call1085:CreateColorPicker({
+    Color = Color3.fromRGB(0, 255, 0),
+    Callback = function(_1104, _1104_2, _1104_3, _1104_4, _1104_5, _1104_6)
+    end,
+    Name = "Ambient Color",
+    Flag = "AmbientColorPicker",
+})
+_call1085:CreateSection("Fog Enable")
+_call1085:CreateToggle({
+    CurrentValue = false,
+    Callback = function(_1111, _1111_2, _1111_3, _1111_4, _1111_5, _1111_6)
+    end,
+    Name = "Enable Fog",
+    Flag = "EnableFogToggle",
+})
+_call1085:CreateColorPicker({
+    Color = Color3.fromRGB(34, 139, 34),
+    Callback = function(_1114)
+    end,
+    Name = "Fog Color",
+    Flag = "FogColorPicker",
+})
+_call1085:CreateSection("Saturation Enable")
+local _call1120 = Instance.new("ColorCorrectionEffect")
+_call1120.Brightness = 0
+_call1120.Contrast = 0
+_call1120.Saturation = 0
+_call1120.Parent = game:GetService("Lighting")
+_call1085:CreateToggle({
+    CurrentValue = false,
+    Callback = function(_1123)
+    end,
+    Name = "Enable Saturation",
+    Flag = "SaturationToggle",
+})
+_call1085:CreateSlider({
+    Callback = function(_1126, _1126_2, _1126_3, _1126_4)
+    end,
+    Name = "Value",
+    Suffix = "",
+    CurrentValue = 100,
+    Increment = 1,
+    Range = {
+        [1] = 0,
+        [2] = 300,
+    },
+    Flag = "SaturationLevel",
+})
+_call1085:CreateSection("Enable Time")
+_call1085:CreateToggle({
+    CurrentValue = false,
+    Callback = function(_1131, _1131_2, _1131_3, _1131_4)
+    end,
+    Name = "Enable Time",
+    Flag = "DayTimeChangerToggle",
+})
+_call1085:CreateSlider({
+    Callback = function(_1134)
+    end,
+    Name = "Value",
+    Suffix = "h",
+    CurrentValue = 12,
+    Increment = 1,
+    Range = {
+        [1] = 0,
+        [2] = 24,
+    },
+    Flag = "DayTimeSlider",
+})
+local _call1136 = game:GetService("Lighting")
+local _ = _call1136.Brightness
+local _ = _call1136.Ambient
+local _ = _call1136.OutdoorAmbient
+local _ = _call1136.FogEnd
+local _ = _call1136.GlobalShadows
+for _1144, _1144_2 in pairs(_call1136:GetChildren()) do
+    _1144_2:IsA("ColorCorrectionEffect")
+    local _ = _1144_2.Enabled
+end
+_call1085:CreateToggle({
+    CurrentValue = false,
+    Name = "Fullbright",
+    Callback = function(_1150, _1150_2, _1150_3, _1150_4, _1150_5, _1150_6)
+    end,
+})
+_call1085:CreateSection("Car Mods")
+_call1085:CreateToggle({
+    CurrentValue = false,
+    Name = "Infinite Fuel",
+    Callback = function(_1155, _1155_2, _1155_3, _1155_4)
+    end,
+})
+local _call1157 = _call7:CreateTab("\xF0\x9F\x99\x8D Players")
+_call1157:CreateSection("Players")
+_call1157:CreateParagraph({
+    Title = "Playerlist info",
+    Content = "If the refresh button doesnt clear out new and old players from the dropdown, hit the rejoin button down below to manually refresh it",
+})
+local _call1163 = game:GetService("Players")
+game:GetService("RunService")
+local _ = workspace.CurrentCamera
+game:GetService("ReplicatedStorage")
+for _1172, _1172_2 in ipairs(_call1163:GetPlayers()) do
+    local _ = _1172_2 == _call1163.LocalPlayer
+end
+_call1157:CreateDropdown({
+    Name = "Select Player",
+    CurrentOption = {},
+    Flag = "PlayerDropdown",
+    MultipleOptions = false,
+    Callback = function(_1177, _1177_2, _1177_3, _1177_4, _1177_5)
+    end,
+    Options = {
+        [1] = _1172_2.Name,
+    },
+})
+_call1157:CreateButton({
+    Name = "Refresh Player List",
+    Callback = function(_1180)
+    end,
+})
+_call1157:CreateSection("Rejoin")
+local _ = game:GetService("Players").LocalPlayer
+game:GetService("TeleportService")
+_call1157:CreateButton({
+    Name = "Rejoin Server",
+    Callback = function(_1190)
+    end,
+})
+_call1157:CreateSection("Actions")
+_call1157:CreateButton({
+    Name = "Bring Player",
+    Callback = function()
+    end,
+})
+_call1157:CreateButton({
+    Name = "Teleport to Player",
+    Callback = function(_1198, _1198_2, _1198_3, _1198_4, _1198_5)
+    end,
+})
+_call1157:CreateButton({
+    Name = "Spectate Player",
+    Callback = function(_1201, _1201_2, _1201_3, _1201_4, _1201_5)
+    end,
+})
+_call1157:CreateSection("Spy")
+_call1157:CreateButton({
+    Name = "Show Wallet",
+    Callback = function()
+    end,
+})
+_call1157:CreateButton({
+    Name = "Show Bank Account",
+    Callback = function(_1209, _1209_2, _1209_3, _1209_4)
+    end,
+})
+_call1157:CreateButton({
+    Name = "Show Safe Items",
+    Callback = function(_1212, _1212_2, _1212_3)
+    end,
+})
+_call1157:CreateSection("Self Player Mods")
+_call1157:CreateToggle({
+    CurrentValue = false,
+    Callback = function(_1217, _1217_2)
+    end,
+    Name = "Anti Knockback",
+    Flag = "AntiKnockback",
+})
+_call1157:CreateToggle({
+    CurrentValue = false,
+    Callback = function(_1220, _1220_2, _1220_3, _1220_4)
+    end,
+    Name = "Anti JumpCooldown",
+    Flag = "AntiJumpCooldown",
+})
+_call1157:CreateToggle({
+    CurrentValue = false,
+    Name = "Anti Rent Pay",
+    Callback = function(_1223)
+    end,
+})
+_call1157:CreateToggle({
+    CurrentValue = false,
+    Name = "Anti Jail",
+    Callback = function(_1226, _1226_2, _1226_3, _1226_4, _1226_5)
+    end,
+})
+_call1157:CreateToggle({
+    CurrentValue = false,
+    Name = "Infinite Sleep",
+    Callback = function(_1229, _1229_2, _1229_3, _1229_4, _1229_5, _1229_6)
+    end,
+})
+_call1157:CreateToggle({
+    CurrentValue = false,
+    Name = "Infinite Hunger",
+    Callback = function(_1232, _1232_2, _1232_3, _1232_4)
+    end,
+})
+_call1157:CreateToggle({
+    CurrentValue = false,
+    Name = "Infinite Stamina",
+    Callback = function(_1235, _1235_2, _1235_3, _1235_4, _1235_5, _1235_6)
+    end,
+})
+_call1157:CreateToggle({
+    CurrentValue = false,
+    Name = "No Camera Bobbing",
+    Callback = function(_1238, _1238_2, _1238_3)
+    end,
+})
+_call1157:CreateToggle({
+    CurrentValue = false,
+    Callback = function(_1241, _1241_2, _1241_3, _1241_4, _1241_5)
+    end,
+    Name = "Disable Blood",
+    Flag = "RemoveBloodToggle",
+})
+_call1157:CreateToggle({
+    CurrentValue = false,
+    Callback = function(_1244)
+    end,
+    Name = "Instant Respawn",
+    Flag = "FasterRespawn",
+})
+_call1157:CreateToggle({
+    CurrentValue = false,
+    Callback = function(_1247, _1247_2, _1247_3, _1247_4, _1247_5)
+    end,
+    Name = "Respawn Where You Died",
+    Flag = "RespawnWhereDied",
+})
